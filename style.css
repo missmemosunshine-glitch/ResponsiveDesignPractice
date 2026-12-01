@@ -1,0 +1,33 @@
+.course-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.course-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+@media (min-width: 768px) {
+    .course-container {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .course-card {
+    box-sizing: border-box;
+    flex: 1 1 calc(50% - 20px);
+}
+}
+@media (min-width: 1200px) {
+    .course-card {
+        flex: 0 0 calc(33.333% - 14px);
+    }
+}
+    
